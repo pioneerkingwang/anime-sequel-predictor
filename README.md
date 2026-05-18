@@ -8,7 +8,7 @@
 
 ## Status
 
-**Active development** — last release 2026/05.
+**Core development complete** — the main features and framework foundation are essentially in place; occasional maintenance from here on. Last release 2026/05.
 
 ---
 
@@ -20,6 +20,7 @@
 - **Data Source**: AniList GraphQL API
 - **UI**: Streamlit (i18n: en / jp / zh)
 - **Infrastructure**: Docker Compose (PostgreSQL 16 + Python / Jupyter container)
+- **MLOps**: MLflow (experiment tracking + model registry) + Dagster (pipeline orchestration)
 
 ---
 
@@ -69,7 +70,7 @@ No bulk AniList data is redistributed; this project is a third-party application
 
 Provided **"AS IS"** without warranty of any kind.
 
-ML predictions are statistical estimates with limited accuracy: Top-1 ≈ 27.6% on a 5-class classification task (random baseline = 20.0%, i.e., the score you would get by guessing one out of five evenly). The model adds about **+7.6 percentage points** of signal over pure guessing — a meaningful but limited improvement.
+ML predictions are statistical estimates with limited accuracy: Top-1 ≈ 26.2% on a 5-class classification task (random baseline = 20.0%, i.e., the score you would get by guessing one out of five evenly). The model adds about **+6.2 percentage points** of signal over pure guessing — a meaningful but limited improvement.
 
 Not to be relied upon for any business-critical or commercial decision-making.
 
